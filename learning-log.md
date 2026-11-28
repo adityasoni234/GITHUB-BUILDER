@@ -6484,3 +6484,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Updated project README with findings
 
 > Session ended at 21:13:05 UTC
+
+---
+### 2026-11-28 — Night     (10:00 PM IST)
+**Topic:** Model Evaluation — precision, recall, F1, AUC
+
+- Worked through exercises on Model Evaluation — precision, recall, F1, AUC
+- Compared multiple approaches and benchmarked results
+- Updated project README with findings
+
+> Session ended at 22:32:41 UTC
