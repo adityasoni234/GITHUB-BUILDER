@@ -1,1 +1,1 @@
-Last updated: 22:32:41 UTC | Session: Night     (10:00 PM IST) | Topic: Model Evaluation — precision, recall, F1, AUC
+Last updated: 13:40:22 UTC | Session: Evening   (07:00 PM IST) | Topic: Audio signal processing — MFCC & spectrograms
