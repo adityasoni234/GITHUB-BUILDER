@@ -1,1 +1,1 @@
-Last updated: 22:47:49 UTC | Session: Night     (10:00 PM IST) | Topic: CNNs — convolution, pooling, receptive fields
+Last updated: 15:58:25 UTC | Session: Night     (10:00 PM IST) | Topic: REST API design for ML model serving
