@@ -6544,3 +6544,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Cleaned up repo, removed dead code, updated docs
 
 > Session ended at 15:58:25 UTC
+
+---
+### 2026-11-30 — Night     (10:00 PM IST)
+**Topic:** CNNs — convolution, pooling, receptive fields
+
+- Weekly review — consolidated notes on CNNs — convolution, pooling, receptive fields
+- Planned next study sprint
+- Cleaned up repo, removed dead code, updated docs
+
+> Session ended at 21:36:59 UTC
