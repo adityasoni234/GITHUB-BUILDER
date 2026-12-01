@@ -6574,3 +6574,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Debugged an edge case and documented the fix
 
 > Session ended at 07:10:38 UTC
+
+---
+### 2026-12-01 — Night     (10:00 PM IST)
+**Topic:** Hyperparameter tuning with Optuna
+
+- Reviewed core concepts and revised notes
+- Implemented a small prototype to validate understanding
+- Debugged an edge case and documented the fix
+
+> Session ended at 22:57:49 UTC
