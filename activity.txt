@@ -1,1 +1,1 @@
-Last updated: 21:36:59 UTC | Session: Night     (10:00 PM IST) | Topic: CNNs — convolution, pooling, receptive fields
+Last updated: 04:06:32 UTC | Session: Morning   (10:00 AM IST) | Topic: NLP fundamentals — tokenisation & embeddings
