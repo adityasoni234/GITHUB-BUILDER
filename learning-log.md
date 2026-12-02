@@ -6594,3 +6594,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Pushed practice code to a local branch
 
 > Session ended at 06:02:05 UTC
+
+---
+### 2026-12-02 — Night     (10:00 PM IST)
+**Topic:** Reinforcement Learning basics — Q-learning
+
+- Read research paper / documentation on Reinforcement Learning basics — Q-learning
+- Wrote summary notes and added code examples
+- Pushed practice code to a local branch
+
+> Session ended at 11:56:49 UTC
