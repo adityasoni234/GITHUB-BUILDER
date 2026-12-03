@@ -6614,3 +6614,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Pushed practice code to a local branch
 
 > Session ended at 14:01:52 UTC
+
+---
+### 2026-12-03 — Morning   (10:00 AM IST)
+**Topic:** CNNs — convolution, pooling, receptive fields
+
+- Worked through exercises on CNNs — convolution, pooling, receptive fields
+- Compared multiple approaches and benchmarked results
+- Updated project README with findings
+
+> Session ended at 04:06:58 UTC
