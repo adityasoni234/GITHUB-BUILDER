@@ -1,1 +1,1 @@
-Last updated: 18:23:21 UTC | Session: Night     (10:00 PM IST) | Topic: CNNs — convolution, pooling, receptive fields
+Last updated: 05:27:28 UTC | Session: Night     (10:00 PM IST) | Topic: Hyperparameter tuning with Optuna
