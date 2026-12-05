@@ -6724,3 +6724,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Cleaned up repo, removed dead code, updated docs
 
 > Session ended at 21:26:12 UTC
+
+---
+### 2026-12-05 — Night     (10:00 PM IST)
+**Topic:** Reinforcement Learning basics — Q-learning
+
+- Weekly review — consolidated notes on Reinforcement Learning basics — Q-learning
+- Planned next study sprint
+- Cleaned up repo, removed dead code, updated docs
+
+> Session ended at 22:45:48 UTC
