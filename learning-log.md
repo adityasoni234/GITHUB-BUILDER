@@ -6714,3 +6714,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Cleaned up repo, removed dead code, updated docs
 
 > Session ended at 17:25:03 UTC
+
+---
+### 2026-12-05 — Night     (10:00 PM IST)
+**Topic:** Audio signal processing — MFCC & spectrograms
+
+- Weekly review — consolidated notes on Audio signal processing — MFCC & spectrograms
+- Planned next study sprint
+- Cleaned up repo, removed dead code, updated docs
+
+> Session ended at 21:26:12 UTC
