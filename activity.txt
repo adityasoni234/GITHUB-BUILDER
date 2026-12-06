@@ -1,1 +1,1 @@
-Last updated: 21:27:00 UTC | Session: Night     (10:00 PM IST) | Topic: Reinforcement Learning basics — Q-learning
+Last updated: 22:52:13 UTC | Session: Night     (10:00 PM IST) | Topic: Docker & model containerisation
