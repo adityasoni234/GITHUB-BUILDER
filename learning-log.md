@@ -6734,3 +6734,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Cleaned up repo, removed dead code, updated docs
 
 > Session ended at 22:45:48 UTC
+
+---
+### 2026-12-06 — Evening   (07:00 PM IST)
+**Topic:** NLP fundamentals — tokenisation & embeddings
+
+- Reviewed core concepts and revised notes
+- Implemented a small prototype to validate understanding
+- Debugged an edge case and documented the fix
+
+> Session ended at 13:49:34 UTC
