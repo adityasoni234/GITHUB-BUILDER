@@ -6874,3 +6874,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Opened issues for follow-up items
 
 > Session ended at 23:38:45 UTC
+
+---
+### 2026-12-10 — Morning   (10:00 AM IST)
+**Topic:** Docker & model containerisation
+
+- Weekly review — consolidated notes on Docker & model containerisation
+- Planned next study sprint
+- Cleaned up repo, removed dead code, updated docs
+
+> Session ended at 04:26:56 UTC
