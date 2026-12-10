@@ -1,1 +1,1 @@
-Last updated: 04:26:56 UTC | Session: Morning   (10:00 AM IST) | Topic: Docker & model containerisation
+Last updated: 06:21:29 UTC | Session: Night     (10:00 PM IST) | Topic: Neural Networks & Backpropagation
