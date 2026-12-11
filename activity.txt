@@ -1,1 +1,1 @@
-Last updated: 08:09:41 UTC | Session: Afternoon (02:00 PM IST) | Topic: Neural Networks & Backpropagation
+Last updated: 21:13:49 UTC | Session: Night     (10:00 PM IST) | Topic: Python OOP — design patterns in ML pipelines
