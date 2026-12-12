@@ -1,1 +1,1 @@
-Last updated: 01:48:04 UTC | Session: Night     (10:00 PM IST) | Topic: Reinforcement Learning basics — Q-learning
+Last updated: 06:42:21 UTC | Session: Night     (10:00 PM IST) | Topic: Python OOP — design patterns in ML pipelines
