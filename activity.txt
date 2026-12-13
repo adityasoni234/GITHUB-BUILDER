@@ -1,1 +1,1 @@
-Last updated: 06:32:56 UTC | Session: Night     (10:00 PM IST) | Topic: NLP fundamentals — tokenisation & embeddings
+Last updated: 19:22:24 UTC | Session: Night     (10:00 PM IST) | Topic: Python OOP — design patterns in ML pipelines
