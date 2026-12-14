@@ -1,1 +1,1 @@
-Last updated: 04:31:05 UTC | Session: Morning   (10:00 AM IST) | Topic: Python OOP — design patterns in ML pipelines
+Last updated: 06:38:46 UTC | Session: Night     (10:00 PM IST) | Topic: Model Evaluation — precision, recall, F1, AUC
