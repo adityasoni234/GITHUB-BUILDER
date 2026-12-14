@@ -1,1 +1,1 @@
-Last updated: 00:01:26 UTC | Session: Night     (10:00 PM IST) | Topic: Docker & model containerisation
+Last updated: 04:31:05 UTC | Session: Morning   (10:00 AM IST) | Topic: Python OOP — design patterns in ML pipelines
