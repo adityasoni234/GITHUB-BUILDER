@@ -7174,3 +7174,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Debugged an edge case and documented the fix
 
 > Session ended at 23:10:32 UTC
+
+---
+### 2026-12-17 — Night     (10:00 PM IST)
+**Topic:** Docker & model containerisation
+
+- Read research paper / documentation on Docker & model containerisation
+- Wrote summary notes and added code examples
+- Pushed practice code to a local branch
+
+> Session ended at 11:10:40 UTC
