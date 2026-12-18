@@ -1,1 +1,1 @@
-Last updated: 20:42:18 UTC | Session: Night     (10:00 PM IST) | Topic: Hyperparameter tuning with Optuna
+Last updated: 10:43:21 UTC | Session: Night     (10:00 PM IST) | Topic: Docker & model containerisation
