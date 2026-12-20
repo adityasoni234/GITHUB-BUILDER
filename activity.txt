@@ -1,1 +1,1 @@
-Last updated: 19:55:36 UTC | Session: Night     (10:00 PM IST) | Topic: Transformer architecture & attention mechanism
+Last updated: 10:19:11 UTC | Session: Night     (10:00 PM IST) | Topic: Neural Networks & Backpropagation
