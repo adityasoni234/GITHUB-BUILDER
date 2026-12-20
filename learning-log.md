@@ -7304,3 +7304,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Cleaned up repo, removed dead code, updated docs
 
 > Session ended at 10:19:11 UTC
+
+---
+### 2026-12-20 — Night     (10:00 PM IST)
+**Topic:** Model Evaluation — precision, recall, F1, AUC
+
+- Weekly review — consolidated notes on Model Evaluation — precision, recall, F1, AUC
+- Planned next study sprint
+- Cleaned up repo, removed dead code, updated docs
+
+> Session ended at 14:44:56 UTC
