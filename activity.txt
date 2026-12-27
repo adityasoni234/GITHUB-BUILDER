@@ -1,1 +1,1 @@
-Last updated: 15:33:48 UTC | Session: Night     (10:00 PM IST) | Topic: Docker & model containerisation
+Last updated: 18:33:33 UTC | Session: Night     (10:00 PM IST) | Topic: Data Preprocessing & Feature Engineering
