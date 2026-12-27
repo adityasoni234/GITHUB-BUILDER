@@ -7574,3 +7574,13 @@ Updated automatically 4× a day via GitHub Actions.
 - Debugged an edge case and documented the fix
 
 > Session ended at 20:16:06 UTC
+
+---
+### 2026-12-27 — Night     (10:00 PM IST)
+**Topic:** Transformer architecture & attention mechanism
+
+- Read research paper / documentation on Transformer architecture & attention mechanism
+- Wrote summary notes and added code examples
+- Pushed practice code to a local branch
+
+> Session ended at 11:21:04 UTC
