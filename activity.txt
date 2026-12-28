@@ -1,1 +1,1 @@
-Last updated: 13:34:51 UTC | Session: Evening   (07:00 PM IST) | Topic: Reinforcement Learning basics — Q-learning
+Last updated: 19:20:42 UTC | Session: Night     (10:00 PM IST) | Topic: NLP fundamentals — tokenisation & embeddings
